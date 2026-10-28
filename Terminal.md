@@ -1,0 +1,1 @@
+Terminal is the main menu, where canonically, is EXP 283, the person you play as. 
