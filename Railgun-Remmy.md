@@ -1,0 +1,2 @@
+This person was orginally human, but got lost in VOID.
+They have brown antlers, with a red cap on the left one. Their skin color is blue, with tears streaming down. They only appear in the secret room in near the boiler.
