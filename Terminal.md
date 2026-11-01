@@ -1,1 +1,1 @@
-Terminal is the main menu, where canonically, is being used by [EXP00342](https://github.com/susamoungua/PYRPG/wiki/EXPD00342), the person you play as. They use the terminal to log entrys and then go to sleep.
+Terminal is where you see through the Protagonists, where canonically, is being used by [EXP00342](https://github.com/susamoungua/PYRPG/wiki/EXPD00342), the person you play as. The player views the world through a terminal output.
