@@ -1,5 +1,4 @@
-
-PYRPG PYRPG PYRPG PYRPG PYRPG  
+PytRPG PytRPG PytRPG PytRPG
 
 RULE 1: No P*rn (like come on!). 
 
